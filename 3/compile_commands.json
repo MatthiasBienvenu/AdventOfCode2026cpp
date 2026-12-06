@@ -1,0 +1,14 @@
+[
+  {
+    "file": "main.cpp",
+    "arguments": [
+      "g++",
+      "main.cpp",
+      "-std=c++23",
+      "-o",
+      "main"
+    ],
+    "directory": "/home/idiams/Projects/AdventOfCode2026/3",
+    "output": "main"
+  }
+]
